@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f1ef">
+  <meta name="description" content="Recettes rapides, planning des repas et liste de courses, partagés par salle.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DREstTjKmXHLQ1mcyciayUmvRRGEoLC/CB8LuoLjdus=' 'sha256-YiZhecdA/9oP+7KdaIP/zjhSzgUtb5Sj36m0kd0TVDA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; font-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>CuisineEnLigne</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script>(function(){var t='auto';try{t=(JSON.parse(localStorage.getItem('cuisine.prefs')||'{}')||{}).theme||'auto'}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+  <script type="importmap">
+    { "imports": { "preact": "./vendor/preact.js", "preact/hooks": "./vendor/hooks.js", "htm": "./vendor/htm.js" } }
+  </script>
+  <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script src="vendor/supabase.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>CuisineEnLigne a besoin de JavaScript.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
